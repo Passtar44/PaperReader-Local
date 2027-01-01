@@ -1,0 +1,24 @@
+{
+  "title": "纸桥小记 / A Paper Bridge",
+  "revision": "paper-bridge-demo-v1",
+  "subtitle": "虚构的双语演示，不含真实研究。",
+  "mode": "sample",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "paragraphs": [
+    {
+      "id": "intro",
+      "section": "观察 / Observation",
+      "zh": "把一张纸折成手风琴形，横放在两只空纸杯上。点选这句话，写下你想尝试的下一种折法。",
+      "en": "Fold a sheet of paper into an accordion and lay it across two empty cups. Select this sentence to leave a note about the next fold you would try."
+    },
+    {
+      "id": "span",
+      "section": "记录 / Notes",
+      "zh": "如果两只杯子相距 $d$，可以在纸条上画出这个距离，方便下次重复摆放。",
+      "en": "If the cups are a distance $d$ apart, mark that distance on a strip of paper to repeat the setup."
+    }
+  ]
+}
